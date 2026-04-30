@@ -1,0 +1,13 @@
+<h2>Scholarships</h2>
+<link rel="stylesheet" href="/styles.css">
+
+<a href="/scholarship/new">Add</a>
+
+<ul>
+  <% data.forEach(s => { %>
+    <li>
+      <%= s.scholarshipHolder %> - <%= s.percentage %>%
+      <a href="/scholarship/<%= s._id %>/edit">Edit</a>
+    </li>
+  <% }) %>
+</ul>
